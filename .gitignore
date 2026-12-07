@@ -1,0 +1,13 @@
+target/
+.idea/
+*.iml
+.vscode/
+.env
+.DS_Store
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+.wildfly/
+rest-service/.wildfly/

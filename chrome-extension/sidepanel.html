@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Darija Translator</title>
+    <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+<main>
+    <h1>Darija Translator</h1>
+    <p class="hint">Selected page text is pasted automatically. Right-click any selection and choose “Translate to Darija”.</p>
+
+    <label for="inputText">Source text</label>
+    <textarea id="inputText" rows="6" placeholder="Select text on a page, or type here..."></textarea>
+
+    <button id="translateBtn" type="button">Translate to Darija</button>
+    <button id="speakBtn" type="button" hidden>Read aloud</button>
+
+    <section id="resultBox" hidden>
+        <h2>Translation</h2>
+        <p id="resultText"></p>
+    </section>
+    <p id="errorText" class="error" hidden></p>
+
+    <details>
+        <summary>API settings</summary>
+        <label for="apiUrl">API URL</label>
+        <input id="apiUrl" type="text" value="http://localhost:8080/darija-translator/api/translator">
+        <label for="username">Username</label>
+        <input id="username" type="text" value="admin" autocomplete="username">
+        <label for="password">Password</label>
+        <input id="password" type="password" value="admin123" autocomplete="current-password">
+        <button id="saveSettings" type="button">Save settings</button>
+    </details>
+</main>
+<script src="sidepanel.js"></script>
+</body>
+</html>
